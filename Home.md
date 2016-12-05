@@ -1,5 +1,9 @@
 Höfundar að FoodStore HáG eru Hávar, Ármann og Gylfi.<br /> 
 <br />
+<br />
+[Youtube Video](https://www.youtube.com/watch?v=q48nlsRfayg)
+<br />
+<br />
 Windows umhverfi sem heldur utan um FoodStore PoS(Point of Sales) system sem er hannað í c# með Sql database.<br />
 Point of Sales system er Kiosk kerfi sem er notað í verslunum eins og Bónus til að afgreiða vörur.<br /> 
 Servers halda utan um tölvurstarfsfólk frá lagerstarfs til kassastarfsman.<br />
