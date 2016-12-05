@@ -24,9 +24,11 @@ Gera logout button sem gerir windows skipun og drepur á tölvuni. <br />
 Database :<br />
 Fylla ut lager og lagertype id.<br />
 Stilla workhours<br />
+
 Window :<br />
 Bua til annan server fyrir utbu a odrum stad.<br />
 tengja ta med vpn og lata seinni server fa allar grouppolicy fra main server.<br />
+Setja upp sql á server vél.
   
   
 Samantekt : <br />
