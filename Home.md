@@ -11,7 +11,7 @@ Gyfli var lykillmaður á sql database og backup bæði í c# og window.
 Hlutföll voru jöfn yfir alla. 
 
 Hver eru næstu skref, ókláruð virkni, endurbætur.
-c# :
+c# :<br />
 Hlutir sem þarf að klára. :
 Undir ValmyndKassastarfsmadur þarf að laga datagrid og ganga frá Greiða og hætta við sölu button.
 Þarf að copy síðan lagerstarfsman og kassastarf og setja undir 2 mismundi flipa í verslunarstjóri.
